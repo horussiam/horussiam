@@ -1,16 +1,14 @@
-## Hi there 👋
+### أهلاً 👋
 
-<!--
-**horussiam/horussiam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+أنا محروس (حورس)، ببني تطبيقات ويب بالعربي: أنظمة نقاط بيع ومخزون، أدوات AI، ومواقع صغيرة بتوفر وقت.
 
-Here are some ideas to get you started:
+**مشاريعي الشغالة:**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [مكتبة الموديلات](https://horussiam.github.io/ai-models-library/) — دليل عربي لموديلات وأدوات الذكاء الاصطناعي
+- [رمز](https://horussiam.github.io/ramz/) — تحويل أي نص أو ملف أو واي فاي لـ QR
+- [أدوات AI](https://horussiam.github.io/ai-tools-hub/) — أدوات صور وفيديو مجانية في مكان واحد
+- [سيستم محل](https://horussiam.github.io/sysmahal/) — إدارة محل بيع بالكيلو والقطعة والفاتورة
+
+**التقنيات:** JavaScript · HTML/CSS · Supabase · Python
+
+📫 للتواصل: marwanyasser.eg@gmail.com
